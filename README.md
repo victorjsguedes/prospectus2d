@@ -6,14 +6,17 @@ Contouring and gridding software made intuitive and accessible. From scattered d
 Imagined for geophysics, but applicable to a variety of other fields that work with scattered data.
 Free and open-source under [GNU GPL v3](LICENSE).
 
+![Resistivity section in Prospectus2D](docs/manual/workspace.png)
+
+## Examples
+
+![Example 00](docs/manual/example00.png)
 
 ## Installing on Windows
 
 [Download Prospectus2D 1.0.0 for Windows x64](https://github.com/victorjsguedes/prospectus2d/releases/download/v1.0.0/Prospectus2D-1.0.0-Setup.exe) · [Release notes and SHA-256](https://github.com/victorjsguedes/prospectus2d/releases/tag/v1.0.0)
 
 Run the setup, read the license and follow the instructions. Open **Prospectus2D** using one of the created shortcuts.
-
-![Resistivity section in Prospectus2D](docs/manual/workspace.png)
 
 ## Run from source code
 
