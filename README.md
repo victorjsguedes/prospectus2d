@@ -1,10 +1,11 @@
 <img src="src/prospectus2d/icons/logo.png" width="84" alt="Prospectus2D">
 
-# Prospectus2D
+# Prospectus2D – From scattered data to final sections and maps
 
-Contouring and gridding software. From scattered data to final sections and maps.
+Contouring and gridding software. 
 Imagined for geophysicists, but applicable to many other fields of sciences.
-Written in Python with AI generated code. Free and open-source under [GNU GPL v3](LICENSE).
+Written in Python with AI generated code. 
+Free and open-source under [GNU GPL v3](LICENSE).
 
 ## Examples
 
