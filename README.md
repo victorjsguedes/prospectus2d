@@ -2,15 +2,23 @@
 
 # Prospectus2D
 
-Contouring and gridding software made intuitive and accessible. From scattered data to final sections and maps.
-Imagined for geophysics, but applicable to a variety of other fields that work with scattered data.
-Free and open-source under [GNU GPL v3](LICENSE).
-
-![Resistivity section in Prospectus2D](docs/manual/workspace.png)
+Contouring and gridding software. From scattered data to final sections and maps.
+Imagined for geophysicists, but applicable to many other fields of sciences.
+Written in Python with AI generated code. Free and open-source under [GNU GPL v3](LICENSE).
 
 ## Examples
 
 ![Example 00](docs/manual/example00.png)
+![Example 01](docs/manual/example01.png)
+![Example 02](docs/manual/example02.png)
+![Example 03](docs/manual/example03.png)
+![Example 04](docs/manual/example04.png)
+![Example 05](docs/manual/example05.png)
+![Example 06](docs/manual/example06.png)
+![Example 07](docs/manual/example07.png)
+![Example 08](docs/manual/example08.png)
+![Example 09](docs/manual/example09.png)
+![Example 10](docs/manual/example10.png)
 
 ## Installing on Windows
 
