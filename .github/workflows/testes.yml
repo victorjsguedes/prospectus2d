@@ -1,0 +1,28 @@
+name: Testes do Prospectus2D
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  pacote:
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Construir wheel
+        run: python -m pip wheel --no-deps --wheel-dir dist .
+      - name: Instalar o pacote construído
+        shell: pwsh
+        run: |
+          $wheel = Get-ChildItem dist -Filter *.whl
+          python -m pip install $wheel.FullName
+      - name: Executar testes do pacote instalado
+        run: python -m unittest discover -s tests -v

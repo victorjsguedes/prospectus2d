@@ -1,0 +1,10 @@
+﻿Windows x64 | Prospectus2D 1.0.0
+SHA-256 | Application-relative path | Original wheel
+ed54564a3d5ce13328f3414009e2a586f463eebb9fda3d664112f7ba45d77792  rasterio.libs/freexl-1-42fcc8e8097aaea5819be7cc151f1604.dll  rasterio-1.5.0-cp312-cp312-win_amd64.whl
+eff125c3561e543af5b09bb8e52379f695d347531ff719214375e9d351b66496  rasterio.libs/geos-88ee7acd56d16cd0b8bc3b65cfbf1fe7.dll  rasterio-1.5.0-cp312-cp312-win_amd64.whl
+788315da41971dc913c921fcc0477f9c693a275547fa79d83da2aa693e11678d  rasterio.libs/geos_c-8f6dddb1707598fe32c85d1a31571b6d.dll  rasterio-1.5.0-cp312-cp312-win_amd64.whl
+f6a9f9697c1d3624dff736d793670975f6211674676fe22761c375246fb87b63  rasterio.libs/iconv-2-f6a9f9697c1d3624dff736d793670975.dll  rasterio-1.5.0-cp312-cp312-win_amd64.whl
+9bcc978880dd0831835c847d383a1904bf1fc0bd8b4432734ff8b1a9701785c7  rasterio.libs/spatialite-e379e7518ce70153a626abc3882fdb0b.dll  rasterio-1.5.0-cp312-cp312-win_amd64.whl
+0948bdb5c70b82e5055b55e9419b78d68372b1d0ec877277fa6e79276f6299b9  shapely.libs/geos-bf067cd6ff74ee0ad5f3ff52c7ef08c9.dll  shapely-2.2.0-cp312-cp312-win_amd64.whl
+6e65985b30831761887de3217853a720147626b18cb41668cd2bdc43d1bcded1  shapely.libs/geos_c-6dd9fd915eef8a7928285416bef1e666.dll  shapely-2.2.0-cp312-cp312-win_amd64.whl
+bb92c6ac31c92f4f553bffd6bf093db02c858c23e111b0b4df9bafa3fdbe00d1  certifi/cacert.pem  certifi-2026.11.20.tar.gz

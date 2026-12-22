@@ -1,0 +1,33 @@
+# Entregas e experimentos locais da aplicação
+/outputs/
+/work/
+/dados-locais/
+*.prs
+
+# Ambientes Python e arquivos gerados
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Configuração local
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credenciais locais
+**/*.key
+**/*.pfx
+**/*.p12
+**/*.pem
+
+.venv-build/

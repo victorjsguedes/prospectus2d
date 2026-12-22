@@ -1,0 +1,97 @@
+Prospectus2D 1.0.0 for Windows x64
+SOURCE ACCESS AND LIBRARY REPLACEMENT | ACESSO AOS FONTES E SUBSTITUIÇÃO
+
+ENGLISH
+
+The component licenses in licenses/ apply to their respective components.
+The material described below is included locally. Keep the folders together. Copy
+the desired archive to a writable folder before extracting it. Compare its
+SHA-256 with SHA256SUMS.txt.
+
+1. Source files and terms
+
+Open sources/LIBRARIES.txt to match each DLL to its original distribution
+and application-relative path. The two GEOS installations are independent.
+
+* GEOS 3.14.1 for Shapely 2.2.0 and Rasterio 1.5.0 (LGPL 2.1)
+  sources/geos-3.14.1.tar.bz2
+  licenses/additional/GEOS-3.14.1.txt
+* GNU libiconv 1.18 library for Rasterio (LGPL 2.1)
+  sources/libiconv-1.18.tar.gz
+  licenses/additional/libiconv-1.18-COPYING.LIB.txt
+  Other parts of the upstream archive have their own terms.
+* FreeXL 2.0.0 and SpatiaLite 5.1.0 for Rasterio
+  This distribution uses GPL version 3 for code offered under the
+  MPL 1.1 / GPL 2.0 or later / LGPL 2.1 or later alternatives. See
+  LICENSE in the application directory. Original notices and options
+  are preserved. Other files retain their own terms.
+  sources/freexl-2.0.0.tar.gz and sources/libspatialite-5.1.0.tar.gz
+  licenses/additional/FreeXL-2.0.0-COPYING.txt
+  licenses/additional/spatialite-5.1.0-COPYING.txt
+* Certifi 2026.11.20 (MPL 2.0)
+  sources/certifi-2026.11.20.tar.gz and licenses/additional/MPL-2.0.txt
+  The included certifi/cacert.pem matches the file in the source release.
+* Wrapper sources
+  sources/shapely-2.2.0.tar.gz and sources/rasterio-1.5.0.tar.gz
+
+The original archives are unchanged. Separate vcpkg patches, including
+platform-specific changes, are in sources/ports/ under the component name.
+Each portfile.cmake identifies its patches and their application order.
+Do not apply all patches indiscriminately across platforms. The accompanying
+recipes document upstream packaging, not a requirement to use a particular
+build service. The upstream library sources are unmodified.
+
+2. Rebuilding and replacing compatible libraries
+
+See sources/BUILD.txt for the two Windows build paths. The license allows
+you to modify the combined work for your own use and reverse engineer it
+to debug your changes to the extent provided by the LGPL. You may replace
+the LGPL libraries with compatible versions of your own. The application
+terms do not restrict rights independently granted by component licenses.
+
+Close Prospectus2D and work on a private test copy. Save the original DLL
+sets and projects first. Match x64, the exported interface, runtime and
+dependent DLL names, including the suffixes in LIBRARIES.txt. Install a
+compatible GEOS core and C API together in the same package directory.
+Never mix the two sets. For libiconv use the rasterio.libs directory.
+Keep changes local to that copy. On a sample project check geometry,
+coordinate conversion, reading and export before using real data. Restore
+the original set if loading fails. Changing a filename alone cannot correct
+an incompatible interface or dependency. No licensing credentials are
+needed to read or modify these source archives.
+
+PORTUGUÊS
+
+As licenças dos componentes estão em licenses/. Os arquivos indicados na
+seção 1 acompanham esta cópia. Conserve as pastas juntas. Copie o
+arquivo desejado para uma pasta com permissão de escrita, confira o SHA-256
+em SHA256SUMS.txt e descompacte-o.
+
+O arquivo sources/LIBRARIES.txt relaciona cada biblioteca ao pacote de
+origem e ao caminho no aplicativo. Há duas cópias independentes do GEOS
+3.14.1. A cópia do Shapely 2.2.0 usa a receita própria. A do Rasterio 1.5.0
+usa o vcpkg, assim como libiconv 1.18, FreeXL 2.0.0 e SpatiaLite 5.1.0.
+Nos trechos do FreeXL e do SpatiaLite oferecidos sob MPL 1.1, GPL 2.0
+ou posterior ou LGPL 2.1 ou posterior, esta distribuição usa a GPL
+versão 3. Consulte LICENSE na pasta do aplicativo. Os avisos e as
+opções originais permanecem disponíveis. Os demais arquivos mantêm
+seus próprios termos.
+Os pacotes originais estão intactos. As alterações de compilação ficam
+separadas em sources/ports/. Consulte o portfile.cmake de cada componente
+para identificar os ajustes e a ordem de aplicação. O arquivo cacert.pem
+corresponde ao incluído no pacote de código-fonte do Certifi 2026.11.20.
+Os fontes originais das bibliotecas foram preservados.
+
+Consulte sources/BUILD.txt para as instruções de compilação. Nos limites da
+LGPL, é permitido modificar a obra combinada para uso próprio, fazer
+engenharia reversa para depurar essas alterações e substituir as bibliotecas
+por versões compatíveis. Os termos do aplicativo preservam os direitos
+concedidos pelas licenças dos componentes.
+
+Feche o programa, guarde os originais e use uma cópia isolada para teste.
+Confira a arquitetura x64, interfaces, runtime e nomes das dependências,
+inclusive os sufixos de LIBRARIES.txt. Substitua o núcleo e a API C do GEOS
+em conjunto na pasta de cada pacote, sem misturar as duas cópias. Para
+libiconv, use rasterio.libs. Renomear arquivos não corrige uma interface
+incompatível. Teste geometria, conversão de coordenadas, leitura e exportação
+em exemplos. Se houver falha, restaure o conjunto original.

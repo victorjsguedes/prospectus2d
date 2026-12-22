@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+name = "prospectus2d"
+dynamic = ["version"]
+description = "Aplicativo desktop para interpolação, visualização e exportação de seções e mapas geofísicos"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "sv-ttk==2.6.1",
+    "rasterio>=1.4,<2",
+    "pyproj>=3.5,<4",
+    "numpy>=1.24,<3",
+    "matplotlib>=3.8,<4",
+    "openpyxl>=3.1,<4",
+    "scipy>=1.11,<2",
+    "ezdxf>=1.4,<2",
+    "shapely>=2.1,<3",
+]
+
+[project.gui-scripts]
+prospectus2d = "prospectus2d.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+prospectus2d = ["icons/*.png", "icons/*.ico", "examples/*.csv", "examples/*.dat", "examples/*.bln", "examples/*.lvl"]
+
+[tool.setuptools.dynamic]
+version = {attr = "prospectus2d.__version__"}

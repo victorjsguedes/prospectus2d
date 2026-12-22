@@ -1,0 +1,470 @@
+Prospectus2D 1.0.0
+THIRD-PARTY SOFTWARE NOTICES
+The accompanying license texts govern the respective components.
+
+This software is based in part on the work of the Independent JPEG Group.
+This software is based in part on the work of the FreeType Team.
+The FreeType Project (https://freetype.org). See the accompanying FreeType License.
+Qhull source is available from http://www.qhull.org. See Qhull COPYING.
+This product includes software developed by the OpenSSL Project for use in
+the OpenSSL Toolkit (https://www.openssl.org/).
+This product includes software developed by The HDF Group and contributors.
+Computer Modern TrueType fonts from the BaKoMa Fonts Collection by Basil K.
+Malyshev. See the accompanying BaKoMa license and full Yorick notice, which
+must also accompany supporting documentation.
+Contains information from the EPSG Geodetic Parameter Dataset, maintained by
+the IOGP Geomatics Committee. Also includes ESRI, IGNF and NKG records.
+This installation uses Inno Setup by Jordan Russell and Martijn Laan.
+This product uses the Nuitka runtime under its Runtime Library Exception.
+The Matplotlib distribution has been packaged for Windows with this application.
+
+GEOS (two copies with C APIs in Rasterio and Shapely) and GNU libiconv are
+shared libraries covered by the GNU Lesser General Public License. See the
+GEOS and libiconv license files. You may modify the combined work for your
+own use, replace the libraries with compatible modified versions and reverse
+engineer the work to debug those modifications.
+See OPEN-SOURCE-INFORMATION.txt for the accompanying sources, patches,
+build recipes and replacement instructions for each library family.
+
+For tri-licensed portions of FreeXL and SpatiaLite we use GNU GPL v3
+under the GPL v2 or later option. See LICENSE and OPEN-SOURCE-INFORMATION.txt.
+The original notices, alternative grants and source archives are preserved.
+Certifi includes Mozilla trust data under Mozilla Public License 2.0.
+The certificate bundle is located at certifi/cacert.pem.
+Covered source files are supplied locally in the sources directory.
+The original packages and separate build patches are identified in
+OPEN-SOURCE-INFORMATION.txt.
+The applicable licenses govern source access and redistribution.
+
+ONLINE SATELLITE IMAGE
+Copernicus Sentinel-2 Level 3 Quarterly Mosaics (S2MSI_L3__MCQ)
+Produced by the European Space Agency (ESA) for Copernicus.
+Taylor Geospatial Engine mirrors the imagery through Source Cooperative.
+https://source.coop/tge-labs/sentinel-2-quarterly-cloudless-mosaics
+
+The application processes Sentinel data locally. For public communication
+or distribution of a processed output, supply the following attribution,
+replacing [Year] with the year of the source data, not the export date.
+Contains modified Copernicus Sentinel data [Year]
+
+For unmodified Sentinel data, the source notice is Copernicus Sentinel
+data [Year]. The RGB layer produced by this application is modified.
+Keep the credit with the image or accompanying material, including after
+cropping, format conversion or removal of metadata.
+
+The Copernicus notice permits lawful reproduction, distribution, public
+communication, modification and combination, including commercial uses.
+Its terms on limitations, absence of warranty and claims against the EU
+and data providers apply as set out in the official notice, subject to
+applicable law. No endorsement by the providers is implied.
+Legal notice on the use of Copernicus Sentinel Data and Service Information
+https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
+
+Access to the mirror is separate from rights in the data. The data notice
+does not guarantee access to a particular server, free service or uptime.
+
+ADDITIONAL CREDITS
+This product uses the Anti-Grain Geometry 2.4 rendering engine by Maxim
+Shemanarev. The complete copyright and permission text accompanies this
+distribution. Additional notices cover compiler runtime code, font libraries,
+Unicode data, Python, Rust and build inputs. An accompanying notice does not
+imply that every optional feature or development tool is installed.
+The International Association of Oil & Gas Producers (IOGP) owns the EPSG
+Geodetic Parameter Dataset. EPSG information is supplied without a separate
+charge.
+See https://epsg.org/terms-of-use.html for the dataset terms.
+PROJ 9.5.1 incorporates EPSG v11.022 and PROJ 9.7.1 incorporates EPSG v12.029.
+Esri coordinate-system records are part of the geodetic databases.
+Check the area of use, units and suitability of each coordinate operation.
+Use the supplied geodetic databases under the applicable data terms.
+
+SUPPLEMENTARY NOTICES
+  licenses/supplement/AGG-2.4.txt
+  licenses/supplement/CPython-3.12.15.txt
+  licenses/supplement/delvewheel.txt
+  licenses/supplement/FreeType-2.6.1-FTL.txt
+  licenses/supplement/FreeType-2.6.1-terms.txt
+  licenses/supplement/freexl-AUTHORS.txt
+  licenses/supplement/GCC-15-GPL3.txt
+  licenses/supplement/geos-AUTHORS.txt
+  licenses/supplement/libiconv-AUTHORS.txt
+  licenses/supplement/libmpdec.txt
+  licenses/supplement/libspatialite-AUTHORS.txt
+  licenses/supplement/MinGW-w64-13-runtime.txt
+  licenses/supplement/PROJ-9.5.1-CITATION.txt
+  licenses/supplement/PROJ-9.7.1-CITATION.txt
+  licenses/supplement/Rust-APACHE.txt
+  licenses/supplement/Rust-COPYRIGHT.txt
+  licenses/supplement/Rust-MIT.txt
+  licenses/supplement/Unicode.txt
+  licenses/supplement/vcpkg-MIT.txt
+  licenses/supplement/Winpthreads.txt
+
+ORIGINAL LICENSE DIRECTORY INDEX
+
+affine-2.4.0
+  licenses/affine-2.4.0/affine-2.4.0.dist-info/LICENSE.txt
+
+attrs-25.4.0
+  licenses/attrs-25.4.0/attrs-25.4.0.dist-info/licenses/LICENSE
+
+certifi-2026.11.20
+  licenses/certifi-2026.11.20/certifi-2026.11.20.dist-info/licenses/LICENSE
+
+cffi-2.1.1
+  licenses/cffi-2.1.1/cffi-2.1.1.dist-info/licenses/LICENSE
+
+click-8.3.1
+  licenses/click-8.3.1/click-8.3.1.dist-info/licenses/LICENSE.txt
+
+cligj-0.7.2
+  licenses/cligj-0.7.2/cligj-0.7.2.dist-info/LICENSE
+
+colorama-0.4.6
+  licenses/colorama-0.4.6/colorama-0.4.6.dist-info/licenses/LICENSE.txt
+
+contourpy-1.4.0
+  licenses/contourpy-1.4.0/contourpy-1.4.0.dist-info/licenses/LICENSE
+
+
+cycler-0.12.1
+  licenses/cycler-0.12.1/cycler-0.12.1.dist-info/LICENSE
+
+et_xmlfile-2.0.0
+  licenses/et_xmlfile-2.0.0/et_xmlfile-2.0.0.dist-info/AUTHORS.txt
+  licenses/et_xmlfile-2.0.0/et_xmlfile-2.0.0.dist-info/LICENCE.python
+  licenses/et_xmlfile-2.0.0/et_xmlfile-2.0.0.dist-info/LICENCE.rst
+
+ezdxf-1.4.3
+  licenses/ezdxf-1.4.3/ezdxf-1.4.3.dist-info/licenses/LICENSE
+
+fonttools-4.69.1
+  licenses/fonttools-4.69.1/fonttools-4.69.1.dist-info/licenses/LICENSE
+  licenses/fonttools-4.69.1/fonttools-4.69.1.dist-info/licenses/LICENSE.external
+
+kiwisolver-1.5.1
+  licenses/kiwisolver-1.5.1/kiwisolver-1.5.1.dist-info/licenses/LICENSE
+
+matplotlib-3.10.1
+  licenses/matplotlib-3.10.1/matplotlib-3.10.1.dist-info/LICENSE
+  licenses/matplotlib-3.10.1/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU
+  licenses/matplotlib-3.10.1/matplotlib/mpl-data/fonts/ttf/LICENSE_STIX
+
+numpy-2.3.5
+  licenses/numpy-2.3.5/numpy-2.3.5.dist-info/LICENSE.txt
+  licenses/numpy-2.3.5/numpy/_core/include/numpy/random/LICENSE.txt
+  licenses/numpy-2.3.5/numpy/ma/LICENSE
+  licenses/numpy-2.3.5/numpy/random/LICENSE.md
+
+openpyxl-3.1.5
+  licenses/openpyxl-3.1.5/openpyxl-3.1.5.dist-info/LICENCE.rst
+
+packaging-26.4
+  licenses/packaging-26.4/packaging-26.4.dist-info/licenses/LICENSE
+  licenses/packaging-26.4/packaging-26.4.dist-info/licenses/LICENSE.APACHE
+  licenses/packaging-26.4/packaging-26.4.dist-info/licenses/LICENSE.BSD
+
+pillow-12.0.0
+  licenses/pillow-12.0.0/pillow-12.0.0.dist-info/licenses/LICENSE
+
+pycparser-3.12
+  licenses/pycparser-3.12/pycparser-3.12.dist-info/licenses/LICENSE
+
+pyparsing-3.3.3
+  licenses/pyparsing-3.3.3/pyparsing-3.3.3.dist-info/licenses/LICENSE
+
+pyproj-3.7.2
+  licenses/pyproj-3.7.2/pyproj-3.7.2.dist-info/licenses/LICENSE
+  licenses/pyproj-3.7.2/pyproj-3.7.2.dist-info/licenses/LICENSE_proj
+  licenses/pyproj-3.7.2/pyproj/proj_dir/share/proj/copyright
+
+python-dateutil-4.0.0
+  licenses/python-dateutil-4.0.0/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md
+  licenses/python-dateutil-4.0.0/python_dateutil-4.0.0.dist-info/licenses/LICENSE
+
+rasterio-1.5.0
+  licenses/rasterio-1.5.0/rasterio-1.5.0.dist-info/licenses/AUTHORS.txt
+  licenses/rasterio-1.5.0/rasterio-1.5.0.dist-info/licenses/LICENSE.txt
+  licenses/rasterio-1.5.0/rasterio/gdal_data/LICENSE.TXT
+  licenses/rasterio-1.5.0/rasterio/gdal_data/copyright
+  licenses/rasterio-1.5.0/rasterio/proj_data/copyright
+
+scipy-1.16.3
+  licenses/scipy-1.16.3/scipy-1.16.3.dist-info/LICENSE.txt
+  licenses/scipy-1.16.3/scipy/_lib/_uarray/LICENSE
+  licenses/scipy-1.16.3/scipy/fft/_pocketfft/LICENSE.md
+  licenses/scipy-1.16.3/scipy/sparse/linalg/_eigen/arpack/COPYING
+  licenses/scipy-1.16.3/scipy/spatial/qhull_src/COPYING_QHULL.txt
+
+shapely-2.2.0
+  licenses/shapely-2.2.0/shapely-2.2.0.dist-info/licenses/LICENSE.txt
+  licenses/shapely-2.2.0/shapely-2.2.0.dist-info/licenses/LICENSE_GEOS
+  licenses/shapely-2.2.0/shapely-2.2.0.dist-info/licenses/LICENSE_win32
+
+sv_ttk-2.6.1
+  licenses/sv_ttk-2.6.1/sv_ttk-2.6.1.dist-info/licenses/LICENSE
+
+typing_extensions-4.16.0
+  licenses/typing_extensions-4.16.0/typing_extensions-4.16.0.dist-info/licenses/LICENSE
+
+tzdata-2026.6
+  licenses/tzdata-2026.6/tzdata-2026.6.dist-info/licenses/LICENSE
+  licenses/tzdata-2026.6/tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE
+
+Nuitka-runtime-4.4.1
+  licenses/Nuitka-runtime-4.4.1/LICENSE-RUNTIME.txt
+  licenses/Nuitka-runtime-4.4.1/LICENSE.txt
+  licenses/Nuitka-runtime-4.4.1/NOTICE.txt
+
+bzip2-1.0.8
+  licenses/bzip2-1.0.8/LICENSE
+
+libexpat-2.9.0
+  licenses/libexpat-2.9.0/COPYING
+
+libffi-3.4.8
+  licenses/libffi-3.4.8/LICENSE
+
+libzlib-1.3.2
+  licenses/libzlib-1.3.2/LICENSE
+
+openssl-3.5.9
+  licenses/openssl-3.5.9/LICENSE.txt
+
+python-3.12.15
+  licenses/python-3.12.15/LICENSE
+
+tk-8.6.15
+  licenses/tk-8.6.15/tcl8.6.15/license.terms
+  licenses/tk-8.6.15/tk8.6/license.terms
+
+vc14_runtime-14.44.35208
+  licenses/vc14_runtime-14.44.35208/LICENSE.RTF
+  licenses/vc14_runtime-14.44.35208/LICENSE.TXT
+
+xz-5.8.4
+  licenses/xz-5.8.4/COPYING
+
+pyproj-native
+  licenses/pyproj-native/libcurl-8.12.1.txt
+  licenses/pyproj-native/libjpeg-turbo-3.1.0.txt
+  licenses/pyproj-native/libjpeg-turbo-IJG.txt
+  licenses/pyproj-native/libtiff-4.7.0.txt
+  licenses/pyproj-native/xz-5.6.3-0BSD.txt
+  licenses/pyproj-native/xz-5.6.3.txt
+  licenses/pyproj-native/zlib-1.3.1.txt
+
+ADDITIONAL LICENSE AND ATTRIBUTION FILES
+
+  licenses/additional/Adobe-AFM-readme.txt
+  licenses/additional/asn1-0.24.1-LICENSE.txt
+  licenses/additional/asn1_derive-0.24.1-LICENSE.txt
+  licenses/additional/base64-0.22.1-LICENSE-APACHE.txt
+  licenses/additional/base64-0.22.1-LICENSE-MIT.txt
+  licenses/additional/bitflags-2.13.0-LICENSE-APACHE.txt
+  licenses/additional/bitflags-2.13.0-LICENSE-MIT.txt
+  licenses/additional/cc-1.2.64-LICENSE-APACHE.txt
+  licenses/additional/cc-1.2.64-LICENSE-MIT.txt
+  licenses/additional/cfg-if-1.0.4-LICENSE-APACHE.txt
+  licenses/additional/cfg-if-1.0.4-LICENSE-MIT.txt
+  licenses/additional/curl-8.17.0.txt
+  licenses/additional/Cython-3.2.0.txt
+  licenses/additional/find-msvc-tools-0.1.9-LICENSE-APACHE.txt
+  licenses/additional/find-msvc-tools-0.1.9-LICENSE-MIT.txt
+  licenses/additional/foreign-types-0.3.2-LICENSE-APACHE.txt
+  licenses/additional/foreign-types-0.3.2-LICENSE-MIT.txt
+  licenses/additional/foreign-types-shared-0.1.1-LICENSE-APACHE.txt
+  licenses/additional/foreign-types-shared-0.1.1-LICENSE-MIT.txt
+  licenses/additional/FreeType-2.14.1.txt
+  licenses/additional/FreeXL-2.0.0-COPYING.txt
+  licenses/additional/GCC-runtime-exception.txt
+  licenses/additional/GEOS-3.14.1.txt
+  licenses/additional/giflib-5.2.2-COPYING.txt
+  licenses/additional/hashbrown-0.16.1-LICENSE-APACHE.txt
+  licenses/additional/hashbrown-0.16.1-LICENSE-MIT.txt
+  licenses/additional/hdf5-1.14.6-COPYING.txt
+  licenses/additional/heck-0.5.0-LICENSE-APACHE.txt
+  licenses/additional/heck-0.5.0-LICENSE-MIT.txt
+  licenses/additional/IJG-3.1.3.txt
+  licenses/additional/Inno-6.7.0.txt
+  licenses/additional/itoa-1.0.18-LICENSE-APACHE.txt
+  licenses/additional/itoa-1.0.18-LICENSE-MIT.txt
+  licenses/additional/json-c-0.18.txt
+  licenses/additional/Lerc-4.0.4.txt
+  licenses/additional/libaec-1.1.3.txt
+  licenses/additional/libaom-3.12.1-AUTHORS.txt
+  licenses/additional/libaom-3.12.1-PATENTS.txt
+  licenses/additional/libaom-3.12.1.txt
+  licenses/additional/libc-0.2.186-LICENSE-APACHE.txt
+  licenses/additional/libc-0.2.186-LICENSE-MIT.txt
+  licenses/additional/libexpat-2.7.3-COPYING.txt
+  licenses/additional/libgeotiff-1.7.4.txt
+  licenses/additional/libiconv-1.18-COPYING.LIB.txt
+  licenses/additional/libjpeg-turbo-3.1.3-BSD.txt
+  licenses/additional/libjpeg-turbo-3.1.3.txt
+  licenses/additional/liblzma-5.8.1.txt
+  licenses/additional/libopenjpeg-2.5.4-LICENSE.txt
+  licenses/additional/libpng-1.6.53.txt
+  licenses/additional/libpq-16.9.txt
+  licenses/additional/libtiff-4.7.1-LICENSE.md.txt
+  licenses/additional/libwebp-1.6.0.txt
+  licenses/additional/libwebp-PATENTS.txt
+  licenses/additional/libxml2-16-2.15.1-Copyright.txt
+  licenses/additional/libzlib-1.3.1-LICENSE.txt
+  licenses/additional/matplotlib-AMSFONTS.txt
+  licenses/additional/matplotlib-BAKOMA.txt
+  licenses/additional/matplotlib-CARLOGO.txt
+  licenses/additional/matplotlib-COLORBREWER.txt
+  licenses/additional/matplotlib-COURIERTEN.txt
+  licenses/additional/matplotlib-JSXTOOLS_RESIZE_OBSERVER.txt
+  licenses/additional/matplotlib-QT4_EDITOR.txt
+  licenses/additional/matplotlib-SOLARIZED.txt
+  licenses/additional/matplotlib-STIX.txt
+  licenses/additional/matplotlib-YORICK.txt
+  licenses/additional/MPL-2.0.txt
+  licenses/additional/netcdf-4.9.3.txt
+  licenses/additional/once_cell-1.21.4-LICENSE-APACHE.txt
+  licenses/additional/once_cell-1.21.4-LICENSE-MIT.txt
+  licenses/additional/openssl-0.10.81-LICENSE-APACHE.txt
+  licenses/additional/openssl-0.10.81-LICENSE.txt
+  licenses/additional/openssl-3.6.0-LICENSE.txt.txt
+  licenses/additional/OpenSSL-4.0.1.txt
+  licenses/additional/openssl-macros-0.1.1-LICENSE-APACHE.txt
+  licenses/additional/openssl-macros-0.1.1-LICENSE-MIT.txt
+  licenses/additional/openssl-sys-0.9.117-LICENSE-MIT.txt
+  licenses/additional/PCRE2-10.47.txt
+  licenses/additional/pem-3.0.6-LICENSE.md.txt
+  licenses/additional/Pillow-RAQM-ack.txt
+  licenses/additional/Pillow-RAQM.txt
+  licenses/additional/pkg-config-0.3.33-LICENSE-APACHE.txt
+  licenses/additional/pkg-config-0.3.33-LICENSE-MIT.txt
+  licenses/additional/portable-atomic-1.13.1-LICENSE-APACHE.txt
+  licenses/additional/portable-atomic-1.13.1-LICENSE-MIT.txt
+  licenses/additional/proc-macro2-1.0.106-LICENSE-APACHE.txt
+  licenses/additional/proc-macro2-1.0.106-LICENSE-MIT.txt
+  licenses/additional/PROJ-9.5.1.txt
+  licenses/additional/PROJ-9.7.1.txt
+  licenses/additional/pyo3-0.29.0-LICENSE-APACHE.txt
+  licenses/additional/pyo3-0.29.0-LICENSE-MIT.txt
+  licenses/additional/pyo3-build-config-0.29.0-LICENSE-APACHE.txt
+  licenses/additional/pyo3-build-config-0.29.0-LICENSE-MIT.txt
+  licenses/additional/pyo3-ffi-0.29.0-LICENSE-APACHE.txt
+  licenses/additional/pyo3-ffi-0.29.0-LICENSE-MIT.txt
+  licenses/additional/pyo3-macros-0.29.0-LICENSE-APACHE.txt
+  licenses/additional/pyo3-macros-0.29.0-LICENSE-MIT.txt
+  licenses/additional/pyo3-macros-backend-0.29.0-LICENSE-APACHE.txt
+  licenses/additional/pyo3-macros-backend-0.29.0-LICENSE-MIT.txt
+  licenses/additional/Qhull-2020.2.txt
+  licenses/additional/quote-1.0.45-LICENSE-APACHE.txt
+  licenses/additional/quote-1.0.45-LICENSE-MIT.txt
+  licenses/additional/rustc-demangle-0.1.27-LICENSE-APACHE.txt
+  licenses/additional/rustc-demangle-0.1.27-LICENSE-MIT.txt
+  licenses/additional/self_cell-1.2.2-LICENSE-APACHE.txt
+  licenses/additional/self_cell-1.2.2-LICENSE-GPLv2.txt
+  licenses/additional/shlex-2.0.1-LICENSE-APACHE.txt
+  licenses/additional/shlex-2.0.1-LICENSE-MIT.txt
+  licenses/additional/SLJIT.txt
+  licenses/additional/spatialite-5.1.0-COPYING.txt
+  licenses/additional/syn-2.0.117-LICENSE-APACHE.txt
+  licenses/additional/syn-2.0.117-LICENSE-MIT.txt
+  licenses/additional/target-lexicon-0.13.5-LICENSE.txt
+  licenses/additional/tinyxml2-11.0.0.txt
+  licenses/additional/unicode-ident-1.0.24-LICENSE-APACHE.txt
+  licenses/additional/unicode-ident-1.0.24-LICENSE-MIT.txt
+  licenses/additional/unicode-ident-1.0.24-LICENSE-UNICODE.txt
+  licenses/additional/vcpkg-0.2.15-LICENSE-APACHE.txt
+  licenses/additional/vcpkg-0.2.15-LICENSE-MIT.txt
+  licenses/additional/zstd-1.5.7-LICENSE.txt
+
+
+			BaKoMa Fonts Licence
+			--------------------
+
+  This licence covers two font packs (known as BaKoMa Fonts Collection,
+  which is available at `CTAN:fonts/cm/ps-type1/bakoma/'):
+
+    1) BaKoMa-CM (1.1/12-Nov-94)
+       Computer Modern Fonts in PostScript Type 1 and TrueType font formats.
+
+    2) BaKoMa-AMS (1.2/19-Jan-95)
+       AMS TeX fonts in PostScript Type 1 and TrueType font formats.
+   
+  Copyright (C) 1994, 1995, Basil K. Malyshev. All Rights Reserved.
+
+  Permission to copy and distribute these fonts for any purpose is 
+  hereby granted without fee, provided that the above copyright notice, 
+  author statement and this permission notice appear in all copies of 
+  these fonts and related documentation.
+
+  Permission to modify and distribute modified fonts for any purpose is 
+  hereby granted without fee, provided that the copyright notice, 
+  author statement, this permission notice and location of original 
+  fonts (http://www.ctan.org/tex-archive/fonts/cm/ps-type1/bakoma)
+  appear in all copies of modified fonts and related documentation.
+
+  Permission to use these fonts (embedding into PostScript, PDF, SVG
+  and printing by using any software) is hereby granted without fee. 
+  It is not required to provide any notices about using these fonts.
+
+ Basil K. Malyshev
+ INSTITUTE FOR HIGH ENERGY PHYSICS
+ IHEP, OMVT
+ Moscow Region
+ 142281 PROTVINO
+ RUSSIA
+
+ E-Mail:	bakoma@mail.ru
+      or	malyshev@mail.ihep.ru
+
+
+
+BSD-style license for gist/yorick colormaps.
+
+Copyright:
+
+  Copyright (c) 1996.  The Regents of the University of California.
+			 All rights reserved.
+
+Permission to use, copy, modify, and distribute this software for any
+purpose without fee is hereby granted, provided that this entire
+notice is included in all copies of any software which is or includes
+a copy or modification of this software and in all copies of the
+supporting documentation for such software.
+
+This work was produced at the University of California, Lawrence
+Livermore National Laboratory under contract no. W-7405-ENG-48 between
+the U.S. Department of Energy and The Regents of the University of
+California for the operation of UC LLNL.
+
+
+			      DISCLAIMER
+
+This software was prepared as an account of work sponsored by an
+agency of the United States Government.  Neither the United States
+Government nor the University of California nor any of their
+employees, makes any warranty, express or implied, or assumes any
+liability or responsibility for the accuracy, completeness, or
+usefulness of any information, apparatus, product, or process
+disclosed, or represents that its use would not infringe
+privately-owned rights.  Reference herein to any specific commercial
+products, process, or service by trade name, trademark, manufacturer,
+or otherwise, does not necessarily constitute or imply its
+endorsement, recommendation, or favoring by the United States
+Government or the University of California.  The views and opinions of
+authors expressed herein do not necessarily state or reflect those of
+the United States Government or the University of California, and
+shall not be used for advertising or product endorsement purposes.
+
+
+				AUTHOR
+
+David H. Munro wrote Yorick and Gist.  Berkeley Yacc (byacc) generated
+the Yorick parser.  The routines in Math are from LAPACK and FFTPACK;
+MathC contains C translations by David H. Munro.  The algorithms for
+Yorick's random number generator and several special functions in
+Yorick/include were taken from Numerical Recipes by Press, et. al.,
+although the Yorick implementations are unrelated to those in
+Numerical Recipes.  A small amount of code in Gist was adapted from
+the X11R4 release, copyright M.I.T. -- the complete copyright notice
+may be found in the (unused) file Gist/host.c.
+

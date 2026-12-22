@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.cmd text eol=crlf
+*.png binary
+/packaging/windows/legal/** -text
+/LICENSE text eol=lf
+/packaging/windows/licenses/** -text

@@ -1,0 +1,57 @@
+﻿Windows x64 | Source build reference / Referência de compilação
+
+Use working directories outside the installation. These are reference
+instructions for compatible builds, not a claim of bit-for-bit reproduction.
+Build tools and transitive dependencies are separate. No compiled tool,
+password, product key or signing material is included.
+
+A. Shapely 2.2.0 / GEOS 3.14.1
+Read shapely/release.yml and shapely/ci/install_geos.cmd.txt as text.
+Use the local geos-3.14.1.tar.bz2 instead of the download in that recipe.
+Extract with an archive reader. With CMake, Ninja and a compatible x64 C++
+toolchain, use the following commands from the extracted GEOS directory.
+Choose a writable installation prefix. The example uses a relative prefix.
+
+cmake -S . -B build -GNinja -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=ON -DBUILD_TESTING=OFF -DCMAKE_INSTALL_PREFIX=../geos-prefix
+cmake --build build
+cmake --install build
+
+B. Rasterio 1.5.0 / GEOS, GNU libiconv, FreeXL and SpatiaLite
+Read rasterio/build-wheels.yaml and rasterio/ci/vcpkg.json. The reference
+checkout of https://github.com/microsoft/vcpkg is
+e535aaceed8ce77d085ba4895cb6d3eae130722a.
+Use the x64-windows triplet and the supplied ports as an overlay. Work from
+a copy of sources with an initialized vcpkg toolchain. The installed tree
+and download cache must be writable. The build may fetch other dependencies.
+The local archives have the SHA-512 values in their portfile.cmake files.
+Stage them in the download cache under the filenames used by those recipes.
+Use the manifest and features in the upstream workflow.
+
+vcpkg install --triplet=x64-windows --x-manifest-root=rasterio/ci --overlay-ports=ports --x-install-root=installed
+
+For a checkout with its own ports, compare each local portfile.cmake and
+patch to the pinned revision. The vcpkg port applies its own patches.
+Use installed/x64-windows/bin for the matching runtime files. Do not apply
+the Rasterio GEOS patch to the separate Shapely build.
+
+C. Wheel packaging and compatibility
+The upstream workflows use delvewheel repair with the relevant GEOS prefix
+or vcpkg bin directory. For rebuilding a wheel, use the corresponding source
+archive, CPython 3.12 x64 and the upstream build configuration. Make the
+matching headers and import libraries available to that build. A repaired
+wheel may use different dependency names. Use a mutually compatible set of
+libraries with the names expected by the consuming modules. Confirm actual
+loader dependencies and ABI compatibility in an isolated copy. See
+LIBRARIES.txt for the original names. Source licenses apply independently.
+
+Português
+Use uma pasta de trabalho separada. Em A, extraia o GEOS local e execute
+os comandos CMake com ferramentas x64 compatíveis. A receita original foi
+preservada como texto. Em B, use o vcpkg na revisão indicada, com o manifesto
+do Rasterio, a arquitetura x64-windows e as receitas locais de ports/.
+As dependências adicionais e ferramentas de compilação são separadas. O
+vcpkg aplica as alterações na ordem definida em cada receita. Não aplique
+as alterações de um pacote ao outro. Em C, ao reconstruir os pacotes Python,
+use CPython 3.12 x64 e confira os nomes de dependências produzidos pelo
+delvewheel e a compatibilidade das interfaces. Os comandos são referências
+para uma compilação compatível e não garantem resultados binários idênticos.
