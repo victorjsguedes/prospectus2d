@@ -1,4 +1,4 @@
-"""Transcreve os artistas visíveis do Matplotlib para entidades DXF R2010."""
+"""Convert visible Matplotlib artists to DXF R2010 entities."""
 import ezdxf
 from ezdxf.lldxf.const import VALID_DXF_LINEWEIGHTS
 from ezdxf import zoom
@@ -10,7 +10,7 @@ from matplotlib.backend_bases import RendererBase
 from matplotlib.path import Path
 from matplotlib.contour import ContourSet
 from matplotlib.collections import QuadMesh
-from .grafico import ViewportMesh
+from .plotting import ViewportMesh
 
 
 def components(shape, kind):
@@ -29,7 +29,7 @@ class CadRenderer(RendererBase):
         self.fig = fig
         self.screen = fig.canvas.get_renderer()
         self.doc = ezdxf.new("R2010")
-        self.doc.units = 0  # As unidades são as dos dados importados.
+        self.doc.units = 0  # Use the units of the imported data.
         self.model = self.doc.modelspace()
         self.ax = fig.axes[0]
         self.origin = self.ax.bbox.min

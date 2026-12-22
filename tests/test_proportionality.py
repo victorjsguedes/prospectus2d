@@ -9,12 +9,12 @@ from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
 
 from prospectus2d.app import App
-from prospectus2d.dados import Level, Section
+from prospectus2d.data import Level, Section
 from prospectus2d.digitize import sample_value
-from prospectus2d.exportacao import export
-from prospectus2d.grafico import DEFAULTS, draw
+from prospectus2d.exporting import export
+from prospectus2d.plotting import DEFAULTS, draw
 from prospectus2d.mosaic import mosaic_figure
-from prospectus2d.projeto import Model, Project, read_project, save_project
+from prospectus2d.project import Model, Project, read_project, save_project
 
 
 def model(name, length, depth):

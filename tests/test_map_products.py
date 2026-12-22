@@ -6,13 +6,13 @@ from unittest.mock import patch
 import numpy as np
 
 from prospectus2d.app import App, ImportDialog
-from prospectus2d.dados import prepare
-from prospectus2d.exportacao import export_model
+from prospectus2d.data import prepare
+from prospectus2d.exporting import export_model
 from prospectus2d.grid_math import arithmetic, gradient
 from prospectus2d.model_io import import_models
 from prospectus2d.mosaic import mosaic_figure
-from prospectus2d.preleitura import Mapping
-from prospectus2d.projeto import batch_files, prepare_batch, read_project, save_project
+from prospectus2d.preview import Mapping
+from prospectus2d.project import batch_files, prepare_batch, read_project, save_project
 from prospectus2d.grid_io import write_grid
 
 
@@ -55,8 +55,8 @@ class MapProducts(unittest.TestCase):
             prepare(self.path, kind="map", z_mode="custom", z_bounds=(5,4))
 
     def test_depth_batch_and_product_roundtrip(self):
-        from prospectus2d.projeto import Model, Project
-        from prospectus2d.grafico import product_defaults
+        from prospectus2d.project import Model, Project
+        from prospectus2d.plotting import product_defaults
         topo = self.root / "topo.csv"
         topo.write_text("distance,depth\n0,-1\n2,2\n")
         bln = self.root / "bounds.bln"

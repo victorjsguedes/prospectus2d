@@ -10,11 +10,11 @@ from matplotlib.collections import QuadMesh
 from matplotlib.figure import Figure
 from scipy.spatial.distance import cdist
 
-from prospectus2d.dados import prepare
+from prospectus2d.data import prepare
 from prospectus2d.gridding import CURVATURE, KRIGING, estimated_grid, suggested_geometry
-from prospectus2d.grafico import DEFAULTS, draw
-from prospectus2d.projeto import Model, Project, read_project, save_project
-from prospectus2d.exportacao import export_model
+from prospectus2d.plotting import DEFAULTS, draw
+from prospectus2d.project import Model, Project, read_project, save_project
+from prospectus2d.exporting import export_model
 
 
 class GriddingTests(unittest.TestCase):
@@ -39,7 +39,7 @@ class GriddingTests(unittest.TestCase):
 
     def test_native_radar_amplitudes_and_per_file_geometry(self):
         with TemporaryDirectory() as root:
-            from prospectus2d.projeto import prepare_batch
+            from prospectus2d.project import prepare_batch
             x, y = np.meshgrid(np.arange(12), np.arange(6))
             radar = (-1.)**y * (x+1)
             path = Path(root)/"radar.dat"

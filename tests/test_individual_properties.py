@@ -4,7 +4,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from prospectus2d.app import App, SAMPLE
-from prospectus2d.projeto import read_project, save_project
+from prospectus2d.project import read_project, save_project
 
 
 class PropertiesTests(unittest.TestCase):

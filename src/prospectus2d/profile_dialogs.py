@@ -4,9 +4,9 @@ from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
 from . import themed_dialog as simpledialog
 
-from .dialogos import choose_action
+from .dialogs import choose_action
 from .grid_dialog import model_list
-from .dados import table
+from .data import table
 from .layer_tools import columns
 from .model_tools import names, ready
 from . import profile_exchange as exchange

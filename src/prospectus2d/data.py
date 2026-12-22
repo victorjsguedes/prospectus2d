@@ -1,5 +1,5 @@
-"""Importação e preparação da malha de uma seção geofísica."""
-from .preleitura import read_rows, split, descriptor, guess
+"""Import data and prepare the grid for a geophysical section."""
+from .preview import read_rows, split, descriptor, guess
 from dataclasses import dataclass
 from pathlib import Path
 import csv
@@ -53,7 +53,7 @@ def table(path, columns, mapping=None, *, depth=False):
     return values, header
 
 def rings(points):
-    """Desmembra os anéis ligados por retornos ao primeiro vértice no BLN."""
+    """Split BLN rings each time the path returns to its first vertex."""
     first = points[0]
     result = []
     i = 0

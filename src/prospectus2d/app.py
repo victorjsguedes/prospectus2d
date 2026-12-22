@@ -1,4 +1,4 @@
-"""Prospectus2D — editor de seções 2D."""
+"""Prospectus2D 2D section editor."""
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import tkinter as tk
@@ -24,11 +24,11 @@ from .digitize import Digitize
 from .ruler import Ruler
 from .profiles import ProfileTool, load_profiles
 from .level_editor import LevelEditor
-from .dados import boundaries, levels_file, prepare, number, table, spacing_count
+from .data import boundaries, levels_file, prepare, number, table, spacing_count
 from .gridding import METHODS, suggested_geometry
-from .grafico import DEFAULTS, product_defaults, palette_has_labels, palette_has_lines, layer_opacity, anchor_scale
-from .dialogos import Preview, ExportDialog, RemoveModels, choose_action, tooltip
-from .projeto import Project, batch_files, prepare_batch, read_project, save_project
+from .plotting import DEFAULTS, product_defaults, palette_has_labels, palette_has_lines, layer_opacity, anchor_scale
+from .dialogs import Preview, ExportDialog, RemoveModels, choose_action, tooltip
+from .project import Project, batch_files, prepare_batch, read_project, save_project
 
 
 BASE = Path(__file__).resolve().parent

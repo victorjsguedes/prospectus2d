@@ -9,7 +9,7 @@ import numpy as np
 from openpyxl import Workbook, load_workbook
 
 from prospectus2d.app import App
-from prospectus2d.dados import Section
+from prospectus2d.data import Section
 from prospectus2d.profiles import ProfileReport, ProfileSettings, extract, load_profiles, separate_profiles
 from prospectus2d.model_io import ImportOptions, import_models
 from prospectus2d.grid_io import write_grid

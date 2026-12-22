@@ -1,2 +1,2 @@
-"""Prospectus2D, aplicativo de seções e mapas geofísicos."""
+"""Prospectus2D for geophysical sections and maps."""
 __version__ = "1.0.0"

@@ -10,7 +10,7 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from matplotlib.figure import Figure
 
 from .appearance import COPPER, TEAL
-from .exportacao import export
+from .exporting import export
 from .model_tools import names
 from .profile_exchange import write_tables
 from .volume import grid_metrics

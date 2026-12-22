@@ -1,7 +1,7 @@
 import unittest
 import numpy as np
 
-from prospectus2d.dados import Section
+from prospectus2d.data import Section
 from prospectus2d.volume import calculate_volume
 
 

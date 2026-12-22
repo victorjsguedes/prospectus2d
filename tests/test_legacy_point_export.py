@@ -8,9 +8,9 @@ import numpy as np
 from openpyxl import load_workbook
 
 from prospectus2d import profile_dialogs as dialogs, profile_exchange as exchange
-from prospectus2d.dados import Section
-from prospectus2d.preleitura import Mapping
-from prospectus2d.projeto import Model, Project, read_project, save_project
+from prospectus2d.data import Section
+from prospectus2d.preview import Mapping
+from prospectus2d.project import Model, Project, read_project, save_project
 
 
 class XYOnlyPointExport(unittest.TestCase):

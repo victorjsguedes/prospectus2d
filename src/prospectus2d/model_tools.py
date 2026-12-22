@@ -6,10 +6,10 @@ from . import themed_dialog as simpledialog
 
 import numpy as np
 
-from .dados import number
+from .data import number
 from matplotlib.figure import Figure
 
-from .grafico import draw
+from .plotting import draw
 from .layer_tools import approve_figure, choose_item
 
 

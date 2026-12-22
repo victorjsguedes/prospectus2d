@@ -7,8 +7,8 @@ from . import themed_dialog as simpledialog
 import numpy as np
 from .layers import Layer, TYPES
 from .layer_tools import columns, choose_item
-from .dados import table
-from .dialogos import choose_action
+from .data import table
+from .dialogs import choose_action
 from .grid_io import read_grid
 
 def vectors(parent,path,kind,section,property_column):
@@ -171,7 +171,7 @@ class AddLayer(simpledialog.Dialog):
                             state="normal" if enabled else "disabled")
             button.pack(anchor="w")
             if kind==TYPES[-1] and not enabled:
-                from .dialogos import tooltip
+                from .dialogs import tooltip
                 reason = "Satellite imagery is available only on maps." if self.model.section.kind!="map" else (
                     "Set an EPSG code in Axes first." if not has_epsg else "This map already has a satellite image.")
                 tooltip(button,reason)
@@ -221,7 +221,7 @@ class AddLayer(simpledialog.Dialog):
                     raise ValueError("Set an EPSG code in Axes first.")
             elif k=="grid":
                 g=read_grid(p)
-                from .grafico import product_defaults
+                from .plotting import product_defaults
                 from .layers import PRODUCT_KEYS
                 layer.style.update({k:v for k,v in product_defaults(self.model.section.kind).items() if k not in PRODUCT_KEYS})
                 layer.style["representation"] = self.representation.get()

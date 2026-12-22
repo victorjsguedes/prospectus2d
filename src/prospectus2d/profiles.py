@@ -16,14 +16,14 @@ from matplotlib.transforms import Bbox
 from matplotlib.lines import Line2D
 from matplotlib.text import Annotation
 
-from .dados import number
-from .dialogos import choose_action
+from .data import number
+from .dialogs import choose_action
 from .layers import grids, Layer
 from .product_actions import empty
 from .digitize import sample_values
-from .exportacao import export
+from .exporting import export
 from .layer_render import render_product
-from .preleitura import read_rows, split
+from .preview import read_rows, split
 from .profile_exchange import write_tables
 from .ruler import Ruler
 

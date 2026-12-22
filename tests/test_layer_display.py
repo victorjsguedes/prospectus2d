@@ -10,14 +10,14 @@ from matplotlib.figure import Figure
 from openpyxl import Workbook, load_workbook
 
 from prospectus2d.app import App
-from prospectus2d.dados import Section
+from prospectus2d.data import Section
 from prospectus2d.layer_export import export_layer
 from prospectus2d.layer_import import AddLayer, import_lines
 from prospectus2d.layer_render import render_product
 from prospectus2d.layers import Layer
-from prospectus2d.preleitura import Mapping
+from prospectus2d.preview import Mapping
 from prospectus2d.product_actions import empty, from_section
-from prospectus2d.projeto import Project, read_project, save_project
+from prospectus2d.project import Project, read_project, save_project
 from prospectus2d.grid_io import write_grid
 
 

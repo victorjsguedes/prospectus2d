@@ -9,11 +9,11 @@ from matplotlib.figure import Figure
 from openpyxl import load_workbook
 
 from prospectus2d.app import App, SAMPLE
-from prospectus2d.dados import boundaries, prepare
-from prospectus2d.dialogos import ExportDialog
+from prospectus2d.data import boundaries, prepare
+from prospectus2d.dialogs import ExportDialog
 from prospectus2d.digitize import save_points
-from prospectus2d.grafico import DEFAULTS, draw
-from prospectus2d.projeto import Model, Project, batch_files, prepare_batch, read_project, save_project
+from prospectus2d.plotting import DEFAULTS, draw
+from prospectus2d.project import Model, Project, batch_files, prepare_batch, read_project, save_project
 
 
 class ImportTests(unittest.TestCase):
@@ -84,8 +84,8 @@ class DigitizeTests(unittest.TestCase):
         app.demo()
         dialog = ExportDialog(app, all_models=True)
         with TemporaryDirectory() as tmp:
-            with patch("prospectus2d.dialogos.filedialog.askdirectory", return_value=tmp), patch(
-                    "prospectus2d.dialogos.messagebox.showinfo") as info:
+            with patch("prospectus2d.dialogs.filedialog.askdirectory", return_value=tmp), patch(
+                    "prospectus2d.dialogs.messagebox.showinfo") as info:
                 dialog.save()
                 info.assert_called_once()
             self.assertEqual(len(list(Path(tmp).rglob("*.png"))), 2)

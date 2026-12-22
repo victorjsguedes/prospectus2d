@@ -1,7 +1,7 @@
-## Alteração
+## Changes
 
-Descreva a mudança e o efeito para quem usa o aplicativo.
+Describe the change and how it affects users.
 
-## Verificação
+## Verification
 
-Informe os testes executados. Para alterações visuais, inclua uma captura com dados sintéticos quando ela ajudar na revisão.
+List the tests you ran. For visual changes, include a screenshot with synthetic data if it helps reviewers.

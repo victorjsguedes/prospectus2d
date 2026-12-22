@@ -9,10 +9,10 @@ from zipfile import ZipFile
 import numpy as np
 
 from prospectus2d.app import App
-from prospectus2d.dados import prepare
-from prospectus2d.dialogos import ExportDialog
+from prospectus2d.data import prepare
+from prospectus2d.dialogs import ExportDialog
 from prospectus2d.model_io import import_models, model_info
-from prospectus2d.projeto import Project, read_project, save_project
+from prospectus2d.project import Project, read_project, save_project
 from prospectus2d.grid_io import read_grid, write_grid
 
 
@@ -66,8 +66,8 @@ class ExchangeTests(unittest.TestCase):
         dlg.picker.selection_clear(0, "end")
         dlg.picker.selection_set(0)
         dlg.picker.selection_set(2)
-        with patch("prospectus2d.dialogos.filedialog.askdirectory", return_value=str(self.root)), patch(
-                "prospectus2d.dialogos.messagebox.showinfo") as info:
+        with patch("prospectus2d.dialogs.filedialog.askdirectory", return_value=str(self.root)), patch(
+                "prospectus2d.dialogs.messagebox.showinfo") as info:
             dlg.save()
             info.assert_called_once()
         files = sorted(self.root.rglob("*.prsmod"))

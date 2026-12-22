@@ -73,7 +73,7 @@ try {
     if (Test-Path "$base\Library\lib\tcl8.6") {
         $argsBuild += "--tcl-library-dir=$base\Library\lib\tcl8.6","--tk-library-dir=$base\Library\lib\tk8.6"
     }
-    Write-Host "Compilando com Nuitka e MinGW64"
+    Write-Host "Compiling with Nuitka and MinGW64"
     Invoke-Checked $Python ($argsBuild + 'launcher.py')
     Invoke-Checked $Python @('-m','nuitka','--version') | Select-String '^Version C compiler:' | ForEach-Object { $_.Line } | Add-Content tools.txt
     if (!(Test-Path "launcher.dist\$exe")) { throw 'Standalone executable missing.' }
@@ -95,13 +95,13 @@ try {
         }
     }
     Invoke-Checked $Python @("$PSScriptRoot\release_check.py", 'standalone', "$work\launcher.dist\$exe", "$work\inputs.json")
-    Write-Host "Montando licencas e documentos"
+    Write-Host "Collecting licenses and documentation"
     Invoke-Checked $Python @("$PSScriptRoot\notices.py","$work\launcher.dist","$work\compilation-report.xml")
     if ((Get-ProjectHash "launcher.dist\LICENSE").Hash -ne (Get-ProjectHash "$root\LICENSE").Hash) {
         throw 'GPL text differs from LICENSE.'
     }
     New-Item -ItemType Directory -Path $output | Out-Null
-    Write-Host "Gerando instalador Inno Setup"
+    Write-Host "Building the Inno Setup installer"
     Invoke-Checked $ISCC @('/Q',"/DVersion=$version","/DStem=$stem","/DIcon=$icon",
         "/DDist=$work\launcher.dist","/O$output","$PSScriptRoot\Prospectus2D.iss")
     Move-Item -LiteralPath "$work\launcher.dist" -Destination "$output\standalone"

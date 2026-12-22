@@ -9,14 +9,14 @@ from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
 
 from prospectus2d.app import App
-from prospectus2d.dados import Section
-from prospectus2d.exportacao import export_model, export_pdf
-from prospectus2d.grafico import product_defaults
+from prospectus2d.data import Section
+from prospectus2d.exporting import export_model, export_pdf
+from prospectus2d.plotting import product_defaults
 from prospectus2d.layer_import import raster, vectors
 from prospectus2d.layers import Layer, grids
 from prospectus2d.model_io import import_models
-from prospectus2d.preleitura import Mapping
-from prospectus2d.projeto import Model, Project, read_project, save_project
+from prospectus2d.preview import Mapping
+from prospectus2d.project import Model, Project, read_project, save_project
 from prospectus2d.profiles import extract, profile_figure
 from prospectus2d.grid_io import read_grid
 

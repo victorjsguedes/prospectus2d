@@ -9,9 +9,9 @@ from matplotlib.contour import ContourSet
 import numpy as np
 
 from . import satellite
-from .grafico import DEFAULTS, product_defaults
+from .plotting import DEFAULTS, product_defaults
 from .layer_tools import choose_item
-from .projeto import Model, Project, read_project, save_project, shared_options
+from .project import Model, Project, read_project, save_project, shared_options
 from .grid_io import read_grid
 
 

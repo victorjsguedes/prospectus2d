@@ -4,9 +4,9 @@ import unittest
 
 import numpy as np
 
-from prospectus2d.dados import prepare
+from prospectus2d.data import prepare
 from prospectus2d.profile_exchange import sample_tables
-from prospectus2d.projeto import Model, Project, read_project, save_project
+from prospectus2d.project import Model, Project, read_project, save_project
 
 
 class CoincidentSamples(unittest.TestCase):

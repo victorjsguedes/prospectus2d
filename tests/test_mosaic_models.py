@@ -10,11 +10,11 @@ from matplotlib.backends.backend_agg import FigureCanvasAgg
 import numpy as np
 
 from prospectus2d.app import App
-from prospectus2d.dados import Section, Level
-from prospectus2d.exportacao import export
+from prospectus2d.data import Section, Level
+from prospectus2d.exporting import export
 from prospectus2d.model_tools import rename, transform_model
 from prospectus2d.mosaic import MosaicDialog, MosaicView, mosaic_figure
-from prospectus2d.projeto import Model, Project, read_project, save_project
+from prospectus2d.project import Model, Project, read_project, save_project
 
 
 def project():

@@ -6,10 +6,10 @@ from unittest.mock import patch
 import numpy as np
 
 from prospectus2d.app import App
-from prospectus2d.dados import Section
+from prospectus2d.data import Section
 from prospectus2d.grid_dialog import GridMath
 from prospectus2d.grid_math import arithmetic, gradient, variable
-from prospectus2d.projeto import save_project, read_project
+from prospectus2d.project import save_project, read_project
 
 
 def plane(name, x, y):

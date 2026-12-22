@@ -1,4 +1,4 @@
-"""Estilos, níveis e renderização da seção em uma Figure Matplotlib."""
+"""Style and render sections and contour levels in a Matplotlib figure."""
 import numpy as np
 from matplotlib import colormaps, colors, ticker
 from matplotlib.cm import ScalarMappable
@@ -6,7 +6,7 @@ from matplotlib.artist import Artist
 from matplotlib.collections import QuadMesh
 
 from . import satellite
-from .dados import number
+from .data import number
 
 
 DEFAULTS = dict(xlabel="Distance (m)", ylabel="Elevation (m)", xmin="", xmax="",

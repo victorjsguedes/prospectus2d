@@ -18,7 +18,7 @@ from prospectus2d.layer_import import AddLayer, raster
 from prospectus2d.layer_render import base_pixels
 from prospectus2d.layers import Layer
 from prospectus2d.level_editor import ContourRow
-from prospectus2d.projeto import Project, read_project, save_project
+from prospectus2d.project import Project, read_project, save_project
 from test_product_layers import product
 
 

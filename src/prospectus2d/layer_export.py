@@ -13,11 +13,11 @@ from matplotlib.markers import MarkerStyle
 from PIL import Image, ImageDraw
 
 from . import satellite
-from .exportacao import export_model
+from .exporting import export_model
 from .layer_render import base_pixels, point_colors
 from .layers import Layer, PRODUCT_KEYS
 from .profile_exchange import write_tables
-from .projeto import Model, Project
+from .project import Model, Project
 from .grid_io import write_grid
 
 VECTOR = ("txt", "csv", "dat", "xlsx", "dxf")

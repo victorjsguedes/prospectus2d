@@ -1,7 +1,5 @@
 Prospectus2D 1.0.0 for Windows x64
-SOURCE ACCESS AND LIBRARY REPLACEMENT | ACESSO AOS FONTES E SUBSTITUIÇÃO
-
-ENGLISH
+SOURCE ACCESS AND LIBRARY REPLACEMENT
 
 The component licenses in licenses/ apply to their respective components.
 The material described below is included locally. Keep the folders together. Copy
@@ -59,39 +57,3 @@ coordinate conversion, reading and export before using real data. Restore
 the original set if loading fails. Changing a filename alone cannot correct
 an incompatible interface or dependency. No licensing credentials are
 needed to read or modify these source archives.
-
-PORTUGUÊS
-
-As licenças dos componentes estão em licenses/. Os arquivos indicados na
-seção 1 acompanham esta cópia. Conserve as pastas juntas. Copie o
-arquivo desejado para uma pasta com permissão de escrita, confira o SHA-256
-em SHA256SUMS.txt e descompacte-o.
-
-O arquivo sources/LIBRARIES.txt relaciona cada biblioteca ao pacote de
-origem e ao caminho no aplicativo. Há duas cópias independentes do GEOS
-3.14.1. A cópia do Shapely 2.2.0 usa a receita própria. A do Rasterio 1.5.0
-usa o vcpkg, assim como libiconv 1.18, FreeXL 2.0.0 e SpatiaLite 5.1.0.
-Nos trechos do FreeXL e do SpatiaLite oferecidos sob MPL 1.1, GPL 2.0
-ou posterior ou LGPL 2.1 ou posterior, esta distribuição usa a GPL
-versão 3. Consulte LICENSE na pasta do aplicativo. Os avisos e as
-opções originais permanecem disponíveis. Os demais arquivos mantêm
-seus próprios termos.
-Os pacotes originais estão intactos. As alterações de compilação ficam
-separadas em sources/ports/. Consulte o portfile.cmake de cada componente
-para identificar os ajustes e a ordem de aplicação. O arquivo cacert.pem
-corresponde ao incluído no pacote de código-fonte do Certifi 2026.11.20.
-Os fontes originais das bibliotecas foram preservados.
-
-Consulte sources/BUILD.txt para as instruções de compilação. Nos limites da
-LGPL, é permitido modificar a obra combinada para uso próprio, fazer
-engenharia reversa para depurar essas alterações e substituir as bibliotecas
-por versões compatíveis. Os termos do aplicativo preservam os direitos
-concedidos pelas licenças dos componentes.
-
-Feche o programa, guarde os originais e use uma cópia isolada para teste.
-Confira a arquitetura x64, interfaces, runtime e nomes das dependências,
-inclusive os sufixos de LIBRARIES.txt. Substitua o núcleo e a API C do GEOS
-em conjunto na pasta de cada pacote, sem misturar as duas cópias. Para
-libiconv, use rasterio.libs. Renomear arquivos não corrige uma interface
-incompatível. Teste geometria, conversão de coordenadas, leitura e exportação
-em exemplos. Se houver falha, restaure o conjunto original.

@@ -9,10 +9,10 @@ from matplotlib.figure import Figure
 from openpyxl import load_workbook
 
 from prospectus2d.app import App, ImportDialog, Preview
-from prospectus2d.dados import Section
+from prospectus2d.data import Section
 from prospectus2d.digitize import sample_value, save_points
-from prospectus2d.grafico import DEFAULTS, draw
-from prospectus2d.projeto import Model, Project, read_project, save_project
+from prospectus2d.plotting import DEFAULTS, draw
+from prospectus2d.project import Model, Project, read_project, save_project
 
 
 def plane():

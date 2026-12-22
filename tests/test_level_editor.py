@@ -4,9 +4,9 @@ import unittest
 from unittest.mock import patch
 
 from prospectus2d.app import App
-from prospectus2d.dados import levels_file
+from prospectus2d.data import levels_file
 from prospectus2d.level_editor import LevelEditor
-from prospectus2d.projeto import read_project, save_project
+from prospectus2d.project import read_project, save_project
 
 
 class LevelEditorTests(unittest.TestCase):
@@ -88,12 +88,12 @@ class LevelEditorTests(unittest.TestCase):
     def test_project_scale_and_user_text(self):
         self.app.demo()
         self.app.project.settings.update(place="Right", scale="Logarithmic", lvldist="Equal intervals",
-                                         bar_label="Resistividade")
+                                         bar_label="Resistivity")
         with TemporaryDirectory() as tmp:
             path = Path(tmp) / "old.prs"
             save_project(path, self.app.project)
             loaded = read_project(path)
         for key, value in dict(place="Right", scale="Logarithmic", lvldist="Equal intervals",
-                               bar_label="Resistividade").items():
+                               bar_label="Resistivity").items():
             self.assertEqual(loaded.settings[key], value)
 

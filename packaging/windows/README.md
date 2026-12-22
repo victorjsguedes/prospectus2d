@@ -1,6 +1,6 @@
-# Prospectus2D para Windows x64
+# Prospectus2D for Windows x64
 
-Use Python 3.12 x64 com Tcl/Tk e metadados do Conda, MinGW64 e Inno Setup 6. O arquivo requirements-build.txt fixa as versões usadas na compilação. Para montar um ambiente a partir do Python 3.12 ativo, execute na raiz do projeto em PowerShell.
+Use 64-bit Python 3.12 with Tcl/Tk and Conda metadata, MinGW64 and Inno Setup 6. The build uses the versions pinned in `requirements-build.txt`. Activate Python 3.12 and run the following commands in PowerShell from the repository root.
 
 ```powershell
 python -m venv .venv-build
@@ -12,10 +12,14 @@ $env:PYTHONPATH = "$PWD\src"
 .\packaging\windows\build.ps1 -Python $python
 ```
 
-Para recompilar, abra **Gerar instalador.cmd** na raiz. O atalho usa primeiro .venv-build e busca o ambiente local P2DBuild se necessário. Para selecionar outro ambiente, arraste seu python.exe sobre o atalho. Use `& ".\Gerar instalador.cmd" --check` para verificar o ambiente sem compilar. Ao concluir a compilação, o terminal mostra o caminho do instalador e o SHA-256. A instalação exige o aceite do arquivo LICENSE (GNU GPLv3) e usa a identidade visual de src/prospectus2d/icons e as imagens wizard de packaging/windows. Para outra instalação do Inno Setup, passe -ISCC ao script PowerShell.
+## Rebuild the installer
 
-Cada execução usa uma subpasta inédita de dist/Prospectus2D-<versão>. O instalador usa identificador, pasta e atalhos próprios. O script verifica dependências, recursos, inicialização da janela, licenças e hashes. A pasta standalone precisa permanecer completa.
+Open **Build installer.cmd** in the repository root. It checks `.venv-build` first, then looks for the local P2DBuild environment. To choose another environment, drag its `python.exe` onto the script. Run `& ".\Build installer.cmd" --check` to check prerequisites without compiling. To specify another Inno Setup installation, pass `-ISCC` to the PowerShell script.
 
-## Antes de distribuir
+Each build creates a new subfolder under `dist/Prospectus2D-<version>`. The script checks dependencies, resources, window startup, licenses and checksums. Keep the standalone folder intact. The terminal displays the installer path and SHA-256 digest when the build finishes.
 
-Confira as licenças e os fontes das bibliotecas nativas presentes na compilação, inclusive FreeXL e SpatiaLite. Atualize o inventário em legal e seu SHA256SUMS.txt se houver alterações. Teste instalação e desinstalação em Windows isolado, inicialização sem rede, projetos e exportações. Disponibilize junto ao instalador o código-fonte correspondente à mesma revisão, incluindo scripts de compilação, recursos e materiais de terceiros aplicáveis.
+The installer has its own identifier, installation folder and shortcuts. It requires acceptance of the GNU GPLv3 text in `LICENSE` and uses icons from `src/prospectus2d/icons` and wizard images from `packaging/windows`.
+
+## Before distribution
+
+Review the licenses and sources for the native libraries in the build, including FreeXL and SpatiaLite. Update the inventory in `legal` and its `SHA256SUMS.txt` when the contents change. Test installation, offline startup, projects, exports and uninstallation in an isolated Windows environment. Provide the corresponding source for the same revision alongside the installer, including build scripts, resources and applicable third-party materials.

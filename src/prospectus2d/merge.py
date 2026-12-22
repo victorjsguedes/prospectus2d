@@ -1,7 +1,7 @@
 """Resample rectangular grids without extrapolating and combine their valid nodes."""
 import numpy as np
 
-from .dados import Section, grid_axes
+from .data import Section, grid_axes
 
 RESAMPLING = ("Bilinear interpolation", "Nearest neighbor", "Cubic convolution")
 OVERLAP = ("Average", "First", "Last", "Minimum", "Maximum", "Sum")

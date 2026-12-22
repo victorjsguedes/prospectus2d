@@ -7,7 +7,7 @@ import re
 
 import numpy as np
 
-from .dados import Section
+from .data import Section
 from .grid_math import aligned
 
 

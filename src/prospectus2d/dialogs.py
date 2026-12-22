@@ -1,9 +1,9 @@
-"""Diálogos de pré-leitura e exportação da seção."""
+"""Preview input data and configure section exports."""
 from pathlib import Path
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 
-from .preleitura import Mapping, SEPARATORS, ROLES, descriptor, guess, sample, split
+from .preview import Mapping, SEPARATORS, ROLES, descriptor, guess, sample, split
 
 
 class Preview(tk.Toplevel):
@@ -295,7 +295,7 @@ class ExportDialog(tk.Toplevel):
                        }.get(fmt,"The file preserves the current product view."))
 
     def save(self):
-        from .exportacao import export_model, export_project
+        from .exporting import export_model, export_project
         fmt = self.format.get().lower()
         if fmt == "grd (512-byte header)":
             fmt = "geosoft grd"
@@ -312,7 +312,7 @@ class ExportDialog(tk.Toplevel):
                 messagebox.showerror("Export products", "Select at least one product.", parent=self)
                 return
             if fmt=="pdf" and self.pdf_mode.get()=="single":
-                from .exportacao import export_pdf
+                from .exporting import export_pdf
                 dest=filedialog.asksaveasfilename(parent=self,defaultextension=".pdf",filetypes=[("PDF","*.pdf")])
                 if dest:
                     try:

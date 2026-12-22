@@ -6,12 +6,12 @@ import numpy as np
 
 from prospectus2d.app import App, ImportDialog
 from prospectus2d.cut_dialog import CutDialog
-from prospectus2d.dados import Section, boundaries
+from prospectus2d.data import Section, boundaries
 from prospectus2d.digitize import point_layers, save_points
 from prospectus2d.product_actions import (ProductDialog, append_created, compatible,
                                          empty, from_section, standalone_layer)
 from prospectus2d.profiles import ProfileReport, extract
-from prospectus2d.projeto import read_project, save_project
+from prospectus2d.project import read_project, save_project
 
 
 def survey():
@@ -133,7 +133,7 @@ class ProductActions(unittest.TestCase):
             self.assertFalse(np.ma.getmaskarray(m.section.z).any())
 
     def test_create_and_append_from_data(self):
-        from prospectus2d.dialogos import Preview
+        from prospectus2d.dialogs import Preview
         app = self.app
         with TemporaryDirectory() as temp:
             data = Path(temp)/"readings.txt"

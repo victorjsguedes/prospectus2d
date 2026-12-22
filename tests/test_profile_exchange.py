@@ -10,9 +10,9 @@ from openpyxl import load_workbook
 
 from prospectus2d.app import App
 from prospectus2d.model_io import model_info
-from prospectus2d.dados import Section
+from prospectus2d.data import Section
 from prospectus2d import profile_dialogs as dialogs, profile_exchange as exchange
-from prospectus2d.projeto import read_project, save_project
+from prospectus2d.project import read_project, save_project
 
 
 def section(name, x, offset):

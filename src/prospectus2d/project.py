@@ -1,4 +1,4 @@
-"""Estado dos modelos e formato autocontido do projeto Prospectus2D."""
+"""Model state and the self-contained Prospectus2D project format."""
 from copy import deepcopy
 from dataclasses import asdict, dataclass, field
 from io import BytesIO
@@ -9,8 +9,8 @@ from tempfile import NamedTemporaryFile
 from zipfile import ZipFile, ZIP_DEFLATED
 
 import numpy as np
-from .dados import Level, Section
-from .grafico import DEFAULTS
+from .data import Level, Section
+from .plotting import DEFAULTS
 
 from . import layers as stack
 
@@ -155,7 +155,7 @@ class Project:
     def remove_models(self, indices):
         removed = set(indices)
         remaining = [m for i,m in enumerate(self.models) if i not in removed]
-        # Se o ativo sair, selecione o próximo sobrevivente ou o último.
+        # If the active model was removed, select the next remaining model or the last one.
         before = sum(i not in removed for i in range(self.active))
         self.active = min(before, len(remaining)-1)
         self.models = remaining
@@ -286,7 +286,7 @@ def batch_files(root, kind="section"):
 
 
 def prepare_batch(entries, mappings, options):
-    from .dados import prepare
+    from .data import prepare
     sections = []
     for name, paths in entries:
         try:

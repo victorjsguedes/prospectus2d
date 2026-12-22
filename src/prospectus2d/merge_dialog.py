@@ -8,7 +8,7 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from matplotlib.figure import Figure
 from matplotlib.patches import Rectangle
 
-from .dados import number
+from .data import number
 from .layers import grids
 from .merge import geometry, merge, output_axes, OVERLAP, RESAMPLING
 from .model_tools import names, ready

@@ -9,14 +9,14 @@ from matplotlib.backends.backend_agg import FigureCanvasAgg
 from PIL import Image
 
 from prospectus2d.app import App
-from prospectus2d.dados import Section
-from prospectus2d.grafico import DEFAULTS, draw
+from prospectus2d.data import Section
+from prospectus2d.plotting import DEFAULTS, draw
 from prospectus2d.layers import Layer
 from prospectus2d.layer_render import vector
 from prospectus2d.layer_export import export_layer
 from prospectus2d.merge import merge, output_axes, OVERLAP, RESAMPLING
 from prospectus2d.merge_dialog import MergeDialog
-from prospectus2d.projeto import Project, Model, read_project
+from prospectus2d.project import Project, Model, read_project
 from prospectus2d.grid_io import read_grid
 
 

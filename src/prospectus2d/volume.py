@@ -6,7 +6,7 @@ from . import themed_dialog as simpledialog
 
 import numpy as np
 
-from .dados import Section, number
+from .data import Section, number
 from .grid_math import aligned
 from .model_tools import names
 

@@ -13,9 +13,9 @@ import numpy as np
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from matplotlib.figure import Figure
 
-from .dados import table
-from .dialogos import Preview, choose_action
-from .grafico import draw
+from .data import table
+from .dialogs import Preview, choose_action
+from .plotting import draw
 
 
 def choose_item(parent, title, labels, current=0):

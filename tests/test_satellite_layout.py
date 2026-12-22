@@ -10,11 +10,11 @@ from matplotlib.backends.backend_agg import FigureCanvasAgg
 
 from prospectus2d import satellite
 from prospectus2d.app import App
-from prospectus2d.dados import Level, Section
-from prospectus2d.grafico import product_defaults
+from prospectus2d.data import Level, Section
+from prospectus2d.plotting import product_defaults
 from prospectus2d.mosaic import mosaic_figure
 from prospectus2d.profiles import extract, profile_figure
-from prospectus2d.projeto import Model, Project, save_project, read_project
+from prospectus2d.project import Model, Project, save_project, read_project
 
 
 def survey(kind="map"):
@@ -93,7 +93,7 @@ class SatelliteLayout(unittest.TestCase):
         from matplotlib import colormaps
         from matplotlib.colors import ListedColormap
         from matplotlib.figure import Figure
-        from prospectus2d.grafico import draw
+        from prospectus2d.plotting import draw
         s = survey()
         opt = dict(product_defaults("map"), epsg="4326", satellite=True, transparency="50%",
                    cmap="test_constant_black", bar=False)

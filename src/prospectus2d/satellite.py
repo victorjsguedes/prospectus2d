@@ -49,7 +49,7 @@ def validate(code, bounds):
 
 def model_bounds(model):
     from .layers import product_limits
-    from .grafico import DEFAULTS
+    from .plotting import DEFAULTS
     if any(l.role=="primary" for l in model.layers):
         return grid_bounds(model.section)
     if not any(l.visible and l.kind!="online satellite image" for l in model.layers):

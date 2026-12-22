@@ -9,10 +9,10 @@ from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
 
 from prospectus2d.app import App, ImportDialog
-from prospectus2d.dialogos import Preview
-from prospectus2d.dados import Section, Level, grid_axes
-from prospectus2d.grafico import DEFAULTS, draw
-from prospectus2d.projeto import Model, Project, read_project, save_project
+from prospectus2d.dialogs import Preview
+from prospectus2d.data import Section, Level, grid_axes
+from prospectus2d.plotting import DEFAULTS, draw
+from prospectus2d.project import Model, Project, read_project, save_project
 
 
 class DisplayControls(unittest.TestCase):

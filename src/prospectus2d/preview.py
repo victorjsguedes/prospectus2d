@@ -1,4 +1,4 @@
-"""Amostragem e seleção explícita das colunas de entrada."""
+"""Sample input data and select columns."""
 from collections import Counter
 from dataclasses import dataclass
 from itertools import islice
@@ -36,7 +36,7 @@ def split(line, sep):
 
 
 def descriptor(line):
-    # Espaços separam palavras; delimitadores consecutivos reservam uma coluna.
+    # Spaces separate words. Consecutive delimiters preserve empty columns.
     result = []
     empty = True
     for token in re.findall(r'"(?:[^"]|"")*"|[^,;\s"]+|[,;\t]', line):

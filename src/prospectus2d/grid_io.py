@@ -7,7 +7,7 @@ from tempfile import NamedTemporaryFile
 
 import numpy as np
 
-from .dados import Section
+from .data import Section
 
 BLANK = 1.70141e38
 GEOMETRY = struct.Struct("<ii8d")

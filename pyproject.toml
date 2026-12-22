@@ -7,7 +7,7 @@ license = "GPL-3.0-only"
 license-files = ["LICENSE"]
 name = "prospectus2d"
 dynamic = ["version"]
-description = "Aplicativo desktop para interpolação, visualização e exportação de seções e mapas geofísicos"
+description = "Desktop application for interpolating, visualizing and exporting geophysical sections and maps"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

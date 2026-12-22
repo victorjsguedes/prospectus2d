@@ -1,11 +1,11 @@
 """Compose a product on one axes for interactive views and exported figures."""
 import numpy as np
 from matplotlib import colors, colormaps
-from .grafico import decimal_label
+from .plotting import decimal_label
 from matplotlib.patches import Polygon
 from . import satellite
-from .grafico import draw, apply_spans, configure_axes
-from .dados import number
+from .plotting import draw, apply_spans, configure_axes
+from .data import number
 from .layers import PRODUCT_KEYS, product_limits
 
 def point_colors(points, style):

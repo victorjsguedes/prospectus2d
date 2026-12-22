@@ -5,7 +5,7 @@ import operator
 import numpy as np
 from scipy import fft, ndimage
 
-from .dados import Section
+from .data import Section
 
 
 def variable(index):

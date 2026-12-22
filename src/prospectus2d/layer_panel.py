@@ -6,7 +6,7 @@ import math
 from matplotlib import colormaps
 from .layers import AXES, PRODUCT_KEYS, detach
 from .layer_import import AddLayer
-from .dialogos import tooltip
+from .dialogs import tooltip
 
 class Panel:
     def __init__(self,app,parent):
@@ -298,7 +298,7 @@ class Targets(simpledialog.Dialog):
 def share(app,axes):
     if not app.project.models or not app.flush():
         return
-    from .grafico import DEFAULTS
+    from .plotting import DEFAULTS
     model=app.panel.model
     layer=app.panel.layer
     targets=[(m,None) for m in app.project.models if m is not model] if axes else [

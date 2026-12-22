@@ -10,7 +10,7 @@ from . import themed_dialog as simpledialog
 import numpy as np
 from matplotlib.lines import Line2D
 from .cut_dialog import SIDES, CutDialog, closed_polygon
-from .dialogos import choose_action
+from .dialogs import choose_action
 from .layers import Layer
 
 

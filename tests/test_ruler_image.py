@@ -10,9 +10,9 @@ from matplotlib.figure import Figure
 from matplotlib.text import Annotation
 
 from prospectus2d.app import App
-from prospectus2d.dados import Section
-from prospectus2d.grafico import DEFAULTS, draw
-from prospectus2d.projeto import read_project, save_project
+from prospectus2d.data import Section
+from prospectus2d.plotting import DEFAULTS, draw
+from prospectus2d.project import read_project, save_project
 
 
 def product(representation):
@@ -46,7 +46,7 @@ class ProductTools(unittest.TestCase):
         np.testing.assert_allclose(ax.collections[0].get_coordinates()[[0, -1],[0, -1]], [[-1,-1.5],[6.5,9]])
 
     def test_shading_uses_source_slopes_next_to_missing_nodes(self):
-        from prospectus2d.grafico import surface_light
+        from prospectus2d.plotting import surface_light
         x = np.array([0., 2., 5., 6., 10.])
         y = np.array([0., 1., 3., 7., 8.])
         z = np.ma.array(2*x[None, :] - y[:, None], mask=False)

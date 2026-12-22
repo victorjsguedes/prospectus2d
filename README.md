@@ -2,21 +2,22 @@
 
 # Prospectus2D
 
-Gratuito e de código aberto sob a [GNU GPL versão 3](LICENSE). A janela principal abre diretamente, sem conta ou conexão. A consulta de imagens de satélite é opcional e requer internet.
+Contouring and gridding software made intuitive and accessible. From scattered data to final sections and maps.
+Imagined for geophysics, but applicable to a variety of other fields that work with scattered data.
+Free and open-source under [GNU GPL v3](LICENSE).
 
-Aplicativo desktop em Python e Tkinter para criar seções geofísicas e mapas de uma propriedade medida, como resistividade ou velocidade sísmica.
 
-## Instalação no Windows x64
+## Installing on Windows
 
-[Baixar Prospectus2D 1.0.0 para Windows x64](https://github.com/victorjsguedes/prospectus2d/releases/download/v1.0.0/Prospectus2D-1.0.0-Setup.exe) · [Notas da versão e SHA-256](https://github.com/victorjsguedes/prospectus2d/releases/tag/v1.0.0)
+[Download Prospectus2D 1.0.0 for Windows x64](https://github.com/victorjsguedes/prospectus2d/releases/download/v1.0.0/Prospectus2D-1.0.0-Setup.exe) · [Release notes and SHA-256](https://github.com/victorjsguedes/prospectus2d/releases/tag/v1.0.0)
 
-Execute o instalador, leia a licença e siga as instruções. Depois, abra **Prospectus2D** pelo menu Iniciar. O instalador inclui o ambiente de execução Python.
+Run the setup, read the license and follow the instructions. Open **Prospectus2D** using one of the created shortcuts.
 
-![Seção de resistividade no Prospectus2D](docs/manual/workspace.png)
+![Resistivity section in Prospectus2D](docs/manual/workspace.png)
 
-## Executar a partir do código-fonte
+## Run from source code
 
-Use Python 3.10 ou superior com Tcl/Tk. Na pasta do repositório, abra o PowerShell e execute:
+Use Python 3.10 or higher with Tcl/Tk. In the repository folder, open PowerShell and run:
 
 ```powershell
 py -3 -m venv .venv
@@ -24,35 +25,29 @@ py -3 -m venv .venv
 .\.venv\Scripts\python.exe -m prospectus2d
 ```
 
-Depois da instalação, também é possível abrir o aplicativo com **Iniciar.cmd**. Em um ambiente Python já ativado, use `python -m pip install -e .` e `python -m prospectus2d`.
+After installation, it is also possible to open the application with **Start.cmd**. In an already activated Python environment, use `python -m pip install -e .` and `python -m prospectus2d`.
 
-## Experimente a primeira seção
+## Features
 
-1. Em **Products → Create product**, escolha **Section** e abra [model.csv](src/prospectus2d/examples/model.csv). Os exemplos também estão em `prospectus2d/examples` na pasta de instalação. Selecione as colunas de distância, elevação e resistividade. Se desejar, inclua `topography.dat` e `boundaries.bln` da mesma pasta antes de criar a seção.
-2. Explore **Axes**, **Layers**, **Levels** e **Color scale**. Para experimentar níveis personalizados, carregue [resistivity.lvl](src/prospectus2d/examples/resistivity.lvl).
-3. Salve o projeto com **Ctrl+S**. Para exportar a figura ou um DXF com hachuras, use **Ctrl+E**.
+- Preview columns, add optional topography and BLN boundaries, and create products in batches.
+- Interpolate scattered data on a Delaunay triangulation and set the grid size by node count or spacing.
+- Adjust contours, vertical exaggeration, profile direction, linear or logarithmic scales, and LVL2 palettes.
+- Browse, append and remove products in self-contained `.prs` projects.
+- Export individual products or entire projects to PNG, JPEG, TIFF, PDF, SVG, DXF, GRD and PRSMOD.
 
-## Recursos
+## Development
 
-- Importação com prévia das colunas, topografia e BLN opcionais e criação em lote.
-- Interpolação linear em triangulação de Delaunay, com malha definida por número de nós ou espaçamento.
-- Controle de contornos, exagero vertical, sentido do perfil, escala linear ou logarítmica e paletas LVL2.
-- Projetos autocontidos `.prs` com navegação, emenda e exclusão de produtos.
-- Exportação individual ou global em PNG, JPEG, TIFF, PDF, SVG, DXF, GRD e PRSMOD.
+The application code is in `src/prospectus2d/`. Icons and synthetic data are included with the installed package. Dependencies, version, and startup command are located in `pyproject.toml`.
 
-## Desenvolvimento
-
-O código da aplicação está em `src/prospectus2d/`. Ícones e dados sintéticos acompanham o pacote instalado. As dependências, a versão e o comando de inicialização ficam em `pyproject.toml`.
-
-Com o ambiente da instalação acima:
+With the installation environment described above:
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 .\.venv\Scripts\python.exe -m pip wheel --no-deps --wheel-dir dist .
 ```
 
-Consulte o [guia de uso](docs/guia-de-uso.md), a [arquitetura e o formato do projeto](docs/arquitetura.md) e o [guia de contribuição](CONTRIBUTING.md). Consulte também o [manual em inglês](docs/manual/Prospectus2D-1.0.0-User-Guide.md) e a [compilação para Windows](packaging/windows/README.md).
+Consult the [user guide](docs/user-guide.md), the [architecture and project format](docs/architecture.md) and the [contribution guide](CONTRIBUTING.md). To build the Windows installer, see the [instructions for **Build installer.cmd**](packaging/windows/README.md).
 
-## Licença
+## License
 
-O código próprio do Prospectus2D é distribuído sob a [GNU General Public License, versão 3](LICENSE) (GPL-3.0-only), sem garantia. O programa pode ser usado, estudado, modificado e redistribuído nos termos dessa licença. Bibliotecas, fontes e dados externos mantêm suas licenças e atribuições. Consulte os [avisos de terceiros](packaging/windows/legal/THIRD-PARTY-NOTICES.txt).
+The Prospectus2D source code is distributed under the [GNU General Public License, version 3](LICENSE) (GPL-3.0-only). The program may be used, studied, modified, and distributed under the terms of this license. Libraries, fonts, and external data retain their licenses and attributions. Consult the [third-party notices](packaging/windows/legal/THIRD-PARTY-NOTICES.txt).

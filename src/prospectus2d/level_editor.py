@@ -8,7 +8,7 @@ from tkinter import colorchooser, filedialog, messagebox, ttk
 
 
 from matplotlib import colors
-from .dados import color, level_records
+from .data import color, level_records
 
 
 def rgb(color):

@@ -2,7 +2,7 @@
 from dataclasses import asdict, dataclass, field, replace
 from io import BytesIO
 import numpy as np
-from .dados import Level
+from .data import Level
 
 TYPES = ("grid", "scatter", "polyline", "polygon", "base image", "online satellite image")
 AXES = set("xlabel ylabel xmin xmax ymin ymax xtick ytick xaxis yaxis xangle yangle proportional reverse grid font_size exaggeration epsg".split())
@@ -68,7 +68,7 @@ def grids(model):
     return [layer for layer in model.layers if layer.visible and layer.kind == "grid"]
 
 def product_limits(model, options):
-    from .grafico import section_limits
+    from .plotting import section_limits
     section=model.section
     extents=[]
     for layer in model.layers:

@@ -4,10 +4,10 @@ import tkinter as tk
 from tkinter import messagebox, simpledialog, ttk
 
 import numpy as np
-from .dados import Section
-from .grafico import product_defaults
+from .data import Section
+from .plotting import product_defaults
 from .layers import Layer, PRODUCT_KEYS, TYPES
-from .projeto import Model
+from .project import Model
 from .model_tools import names
 from . import satellite
 

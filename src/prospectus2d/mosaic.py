@@ -7,8 +7,8 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolb
 from matplotlib.figure import Figure
 from matplotlib.transforms import Bbox
 
-from .dados import number
-from .exportacao import export
+from .data import number
+from .exporting import export
 from .layer_render import render_product
 from .model_tools import names
 

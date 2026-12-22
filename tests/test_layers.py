@@ -11,9 +11,9 @@ from matplotlib.figure import Figure
 
 from prospectus2d.app import App
 from prospectus2d import layer_tools as tools
-from prospectus2d.dados import boundaries, clip_grid, prepare
-from prospectus2d.grafico import DEFAULTS, draw
-from prospectus2d.projeto import Model, Project, read_project, save_project
+from prospectus2d.data import boundaries, clip_grid, prepare
+from prospectus2d.plotting import DEFAULTS, draw
+from prospectus2d.project import Model, Project, read_project, save_project
 
 
 class LayerTests(unittest.TestCase):
@@ -101,7 +101,7 @@ class LayerTests(unittest.TestCase):
         app.reset()
         self.assertFalse(app.vars["topo"].get())
         app.flush()
-        from prospectus2d.preleitura import Mapping
+        from prospectus2d.preview import Mapping
         with patch.object(tools.filedialog, "askopenfilename", return_value=str(self.topo)), patch.object(
                 tools, "columns", return_value=Mapping(" ", False, (0, 1))):
             tools.load_topography(app)

@@ -8,7 +8,7 @@ import numpy as np
 from openpyxl import load_workbook
 
 from prospectus2d.app import App
-from prospectus2d.dados import Section
+from prospectus2d.data import Section
 from prospectus2d.stage_curve import CurveReport, HEADERS, StageDialog, contour_levels, stage_dialog, stage_result
 
 

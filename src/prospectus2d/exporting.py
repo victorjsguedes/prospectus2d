@@ -1,4 +1,4 @@
-"""Exporta o enquadramento da Figure que está no canvas."""
+"""Export the current view of the figure on the canvas."""
 import os
 import re
 from pathlib import Path
@@ -106,7 +106,7 @@ def export_project(project, current, folder, fmt, dpi, transparent, progress, in
         for number, i in enumerate(selected, 1):
             name = project.models[i].section.name
             progress(number, name)
-            # O índice mantém a ordem e distingue nomes repetidos no projeto.
+            # The index preserves order and distinguishes duplicate project names.
             stem = re.sub(r'[<>:"/\\|?*\x00-\x1f]', "_", name)[:100].rstrip(" .")
             path = stage/f"{i+1:03d} - {stem}.{ext}"
             try:
