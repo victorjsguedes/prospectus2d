@@ -8,17 +8,22 @@ Written in Python with AI generated code. Free and open-source under [GNU GPL v3
 
 ## Examples
 
-![Example 00](docs/manual/example00.png)
-![Example 01](docs/manual/example01.png)
-![Example 02](docs/manual/example02.png)
-![Example 03](docs/manual/example03.png)
-![Example 04](docs/manual/example04.png)
-![Example 05](docs/manual/example05.png)
-![Example 06](docs/manual/example06.png)
-![Example 07](docs/manual/example07.png)
-![Example 08](docs/manual/example08.png)
-![Example 09](docs/manual/example09.png)
-![Example 10](docs/manual/example10.png)
+<table>
+  <tr>
+    <td width="20%"><a href="docs/manual/example00.png"><img src="docs/manual/example00.png" width="180" alt="Example 00" /></a></td>
+    <td width="20%"><a href="docs/manual/example01.png"><img src="docs/manual/example01.png" width="180" alt="Example 01" /></a></td>
+    <td width="20%"><a href="docs/manual/example02.png"><img src="docs/manual/example02.png" width="180" alt="Example 02" /></a></td>
+    <td width="20%"><a href="docs/manual/example03.png"><img src="docs/manual/example03.png" width="180" alt="Example 03" /></a></td>
+    <td width="20%"><a href="docs/manual/example04.png"><img src="docs/manual/example04.png" width="180" alt="Example 04" /></a></td>
+  </tr>
+  <tr>
+    <td width="20%"><a href="docs/manual/example05.png"><img src="docs/manual/example05.png" width="180" alt="Example 05" /></a></td>
+    <td width="20%"><a href="docs/manual/example06.png"><img src="docs/manual/example06.png" width="180" alt="Example 06" /></a></td>
+    <td width="20%"><a href="docs/manual/example07.png"><img src="docs/manual/example07.png" width="180" alt="Example 07" /></a></td>
+    <td width="20%"><a href="docs/manual/example08.png"><img src="docs/manual/example08.png" width="180" alt="Example 08" /></a></td>
+    <td width="20%"><a href="docs/manual/example09.png"><img src="docs/manual/example09.png" width="180" alt="Example 09" /></a></td>
+  </tr>
+</table>
 
 ## Installing on Windows
 
