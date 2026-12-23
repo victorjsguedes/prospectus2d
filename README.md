@@ -2,10 +2,27 @@
 
 # Prospectus2D – From scattered data to final sections and maps
 
-Contouring and gridding software. 
+Turn scattered XYZ measurements into regular grids and map them as contours or images with **Prospectus2D**.
+Suitable for any study that relies on measurements at scattered points and needs to result in a cross-section or map.
 Imagined for geophysicists, but applicable to many other fields of sciences.
 Written in Python with AI generated code. 
 Free and open-source under [GNU GPL v3](LICENSE).
+
+## Main features
+
+- User-friendly and intuitive graphical interface.
+- Import a csv, txt, dat or xlsx file, pick the X, Y and Z columns and grid one column or several in a single run.
+- Three gridding methods (triangulation with linear interpolation, kriging, and minimum curvature).
+- Contours with automatic or manual levels, major lines, labels, filled bands.
+- Profiles along drawn or imported lines.
+- Blanking outside the data, with a NoData file or a drawn polygon.
+- Controllable vertical exaggeration of sections.
+- Hillshading on grids represented as images. 
+- Copernicus Sentinel-2 online satellite imagery.
+- Grid math (arithmetic operations, gradient, and filter).
+- Volumes between two surfaces or a surface and a plane.
+- Stage-volume curve.
+- Export individual products or entire projects to PNG, JPEG, TIFF, PDF, SVG, DXF and GRD.
 
 ## Examples
 
@@ -49,14 +66,6 @@ py -3 -m venv .venv
 ```
 
 After installation, it is also possible to open the application with **Start.cmd**. In an already activated Python environment, use `python -m pip install -e .` and `python -m prospectus2d`.
-
-## Features
-
-- Preview columns, add optional topography and BLN boundaries, and create products in batches.
-- Interpolate scattered data on a Delaunay triangulation and set the grid size by node count or spacing.
-- Adjust contours, vertical exaggeration, profile direction, linear or logarithmic scales, and LVL2 palettes.
-- Browse, append and remove products in self-contained `.prs` projects.
-- Export individual products or entire projects to PNG, JPEG, TIFF, PDF, SVG, DXF, GRD and PRSMOD.
 
 ## Development
 
